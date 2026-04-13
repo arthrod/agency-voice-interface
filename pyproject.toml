@@ -12,7 +12,7 @@ dependencies = [
     "google-auth-oauthlib>=1.2.1",
     "numpy",
     "openai",
-    "pillow>=10.4.0",
+    "pillow>=12.2.0",
     "pyaudio",
     "pygame>=2.6.1",
     "python-dotenv>=1.0.1",
